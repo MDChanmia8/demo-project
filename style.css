@@ -1,0 +1,914 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.bacg_gr {
+  background-color: #ddffef;
+  height: 570px;
+}
+.hadder_section {
+}
+.hadder {
+  display: flex;
+  height: 103px;
+  align-items: center;
+  justify-content: space-between;
+}
+.Logo {
+  margin-left: 100px;
+}
+.Logo h1 {
+  color: #06c167;
+  font-family: inter;
+  font-size: 32px;
+  font-weight: 500;
+}
+.Menu {
+}
+.Menu nav {
+  margin-right: 100px;
+}
+.Menu nav ul {
+  text-align: center;
+}
+.Menu nav ul li {
+  display: inline;
+}
+.Menu nav ul li a {
+  color: black;
+  text-decoration: none;
+  padding: 12px;
+  transition: 0.5s;
+  font-family: inter;
+}
+.Menu nav ul li a:hover {
+  color: #06c167;
+  cursor: pointer;
+}
+.Hero_section {
+}
+.Hero {
+  display: flex;
+}
+.Hero_One {
+  width: 50%;
+}
+.Hero_One h1 {
+  font-family: inter;
+  font-size: 75px;
+  font-weight: 600;
+  margin: 100px 0 0 100px;
+  color: #1d1d1f;
+}
+
+.Hero_One p {
+  margin: 25px 0 0 100px;
+  font-family: "Inter";
+  color: #1d1d1fbf;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 29px;
+}
+
+.Hero_One button {
+  margin: 25px 0 0 100px;
+  font-family: "Inter";
+  outline: none;
+  padding: 20px 30px;
+  background: #06c167;
+  border: none;
+  color: white;
+}
+.Our_Partnar {
+  margin: 45px 0 0 80px;
+  display: flex;
+  align-items: center;
+}
+.Our_Partnar img {
+  margin-left: 20px;
+}
+.Our_Partnar button {
+}
+.Hero_Two {
+  width: 50%;
+  position: relative;
+}
+.hero_tex {
+}
+.Tag_Ratting {
+  display: flex;
+  position: absolute;
+  padding: 15px 17px;
+  background-color: whitesmoke;
+  border-radius: 27px;
+  width: 238px;
+  height: 53px;
+  align-items: center;
+  margin: 325px 95px 0 0;
+}
+.Tag_Ratting h5 {
+  font-size: 15px;
+  font-family: inter;
+  font-weight: 500;
+  margin-right: 8px;
+}
+.five_stear {
+}
+
+.five {
+  color: #06c167;
+}
+
+.Tag_R {
+  display: flex;
+  position: absolute;
+  padding: 6px 6px;
+  background-color: whitesmoke;
+  border-radius: 27px;
+  margin-top: 211px;
+  margin-left: 336px;
+  width: 244px;
+  height: 53px;
+}
+.Tag_R img {
+  margin-right: 11px;
+}
+.Tag_R h6 {
+  font-size: 15px;
+  font-family: inter;
+  font-weight: 500;
+  align-content: center;
+}
+.Hero_Image {
+  margin-left: 65px;
+  margin-top: 50px;
+}
+.Place {
+}
+.Polcadot {
+  position: absolute;
+  margin: 466px 0 0 340px;
+}
+.Features {
+  margin: 300px 100px 150px 100px;
+}
+.Features_inn {
+  display: flex;
+  justify-content: space-between;
+  border-top: 2px solid #eaeaea;
+  border-bottom: 2px solid #eaeaea;
+  padding: 39px 0px;
+}
+.Feat_One {
+  display: flex;
+  align-items: center;
+}
+.Feato {
+  color: #06c167;
+  font-size: 21px;
+  background-color: #ecfff8;
+  width: 70px;
+  height: 70px;
+  align-content: center;
+  border-radius: 15px;
+}
+
+.Feat_tex {
+  margin-left: 25px;
+}
+.Feat_tex h5 {
+  font-size: 18px;
+  font-weight: 400;
+  font-family: "Inter";
+  color: #1d1d1f;
+}
+.Feat_tex h6 {
+  color: #616161;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Inter";
+}
+
+.Our_Benefit {
+  display: flex;
+}
+.Benefit_One {
+  width: 50%;
+  margin-left: 100px;
+}
+.Benefit_inn {
+  background-color: #f3fcf7;
+  width: 550px;
+}
+.Benefit_inn img {
+  padding: 0 0 50px 50px;
+}
+.Benefit_Two {
+  width: 50%;
+  padding-top: 84px;
+}
+.Benefit_Two h5 {
+  font-size: 15px;
+  font-weight: 500;
+  font-family: Inter;
+  padding-bottom: 15px;
+}
+.Benefit_Two h2 {
+  font-family: Inter;
+  font-size: 60px;
+  font-weight: 500;
+  padding-bottom: 70px;
+}
+
+.checked {
+}
+.checked ul {
+  list-style: none;
+}
+.checked ul li {
+  padding-bottom: 10px;
+  padding-bottom: 18px;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Inter";
+}
+.checkedd {
+  margin-right: 10px;
+  color: #06c167;
+  font-size: 30px;
+}
+
+.Our_Stars {
+  display: flex;
+  margin-top: 181px;
+}
+.Stars_one {
+  width: 50%;
+  margin: 80px 0 0 100px;
+}
+.Stars_one h6 {
+  font-size: 15px;
+  font-weight: 500;
+  font-family: Inter;
+  padding-bottom: 15px;
+}
+
+.Stars_one h2 {
+  font-family: Inter;
+  font-size: 60px;
+  font-weight: 500;
+  padding-bottom: 70px;
+}
+.Count {
+  display: flex;
+  justify-content: space-between;
+  width: 500px;
+}
+.Count_one {
+}
+.Count_one h3 {
+  font-family: Inter;
+  font-size: 40px;
+  font-weight: 600;
+  padding-bottom: 0px;
+  color: #06c167;
+}
+.Count_one p {
+  color: #616161;
+  margin-top: 8px;
+  font-size: 15px;
+  font-weight: 400;
+  font-family: "Inter";
+}
+.Stars_one button {
+  padding: 30px 35px;
+  background: #06c167;
+  outline: none;
+  border: none;
+  color: white;
+  font-family: inter;
+  font-size: 13px;
+  margin-top: 50px;
+}
+.Stars_Two {
+  width: 50%;
+}
+.Stars_inn {
+  background-color: #ecfff6;
+  width: 544px;
+}
+.Stars_Two img {
+  padding: 0 0 100px 100px;
+}
+.Our_Features {
+  margin-top: 50px;
+}
+.Features_one {
+  text-align: center;
+}
+.Features_one h5 {
+  font-size: 15px;
+  font-weight: 500;
+  font-family: Inter;
+  padding-bottom: 15px;
+}
+.Features_one h2 {
+  font-family: Inter;
+  font-size: 60px;
+  font-weight: 500;
+  padding-bottom: 70px;
+}
+.Features_Two {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 100px 0 100px;
+}
+.Features_Two img {
+  width: 285.5px;
+}
+.Featur {
+  width: 285.5px;
+  border: 2px solid #06c167;
+  padding: 38px;
+  background-color: #f3fcf7;
+}
+.Featur H5 {
+  font-size: 32px;
+  font-weight: 500;
+  font-family: "Inter";
+}
+.Featur button {
+  margin-top: 20px;
+  padding: 10px;
+  color: #06c167;
+  background: #dcfbeb;
+  border: none;
+}
+.Featur P {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Inter";
+  margin-top: 20px;
+}
+.Our_Product {
+}
+.Product_one_ {
+  margin: 100px 100px 0 100px;
+}
+.Product_one_ h6 {
+  font-size: 15px;
+  font-weight: 500;
+  font-family: Inter;
+  padding-bottom: 15px;
+}
+.Product_one_ h2 {
+  font-family: Inter;
+  font-size: 60px;
+  font-weight: 500;
+  padding-bottom: 70px;
+}
+.Product_two {
+  margin-left: 80px;
+  margin-right: 80px;
+}
+.Product_out {
+  display: flex;
+}
+
+.Product_inn {
+  border: 1px solid #06c167;
+  margin: 15px;
+  text-align: center;
+
+  height: 428px;
+  width: 263px;
+}
+
+.Product_inn img {
+  padding: 22px;
+}
+.Star {
+}
+.checked_d {
+  color: #06c167;
+}
+.Product_inn h4 {
+  font-family: "Inter";
+  font-size: 20px;
+  font-weight: 400;
+  margin-top: 20px;
+}
+.Product_inn h3 {
+  font-family: "Inter";
+  font-size: 20px;
+  font-weight: 400;
+  padding-top: 15px;
+  color: #06c167;
+}
+.Product_inn h3 del {
+  color: #d1d0d0;
+}
+.Product_inn button {
+  padding: 12px 30px;
+  margin-top: 20px;
+  color: #06c167;
+  border: 2px solid #06c167;
+  background: white;
+  transition: 0.5s;
+}
+.Product_inn button:hover {
+  padding: 12px 30px;
+  margin-top: 20px;
+  color: #ffffff;
+  border: 2px solid #06c167;
+  background: #06c167;
+}
+.Veggie_Foods {
+  margin: 150px 105px 0 95px;
+  background-image: url(Image/Rectangle\ 8.png);
+  height: 450px;
+  text-align: center;
+  align-content: center;
+}
+
+.Veggie_inn img {
+  object-fit: cover;
+  overflow: hidden;
+}
+
+.Veggie_Foods h2 {
+  font-weight: 600;
+  font-size: 60px;
+  color: white;
+  font-family: "Inter";
+}
+
+.Veggie_Foods button {
+  margin: 25px 0 0 100px;
+  font-family: "Inter";
+  outline: none;
+  padding: 30px 50px;
+  background: #06c167;
+  border: none;
+  color: white;
+}
+
+.Footer {
+  display: flex;
+  margin: 100px 105px 30px 95px;
+}
+
+.Footer_one {
+  width: 279px;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Inter";
+  line-height: 24px;
+}
+.Footer_one h4 {
+  color: #06c167;
+  font-size: 32px;
+  font-weight: 500;
+  font-family: "Inter";
+}
+.Footer_one P {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Inter";
+  margin: 35px 0 35px 0;
+}
+
+.Footer_Soclel {
+}
+.fotter {
+  padding-left: 0px;
+  color: #1d1d1f;
+}
+.fa-instagram {
+  margin-left: 12px;
+}
+.fa-twitter {
+  margin-left: 12px;
+}
+.Footer_one {
+}
+.Footer_tex {
+  font-size: 24px;
+  font-weight: 500;
+  font-family: "Inter";
+}
+.fotter_icon {
+  margin: 35px 0 0 0;
+}
+.fotter_icon ul {
+  list-style: none;
+}
+.fotter_icon ul li {
+}
+.fotter_icon li a {
+  color: #1d1d1f;
+  text-decoration: none;
+  line-height: 30px;
+  font-family: "Inter";
+}
+
+.Footer_two {
+  margin-left: 90px;
+  width: 160px;
+}
+.Footer_Three {
+  margin-left: 38px;
+  width: 160px;
+}
+.Footer_Four {
+  margin-left: 50px;
+  width: 330px;
+}
+
+.Footer_tex h4 {
+}
+.email_sec {
+  margin-top: 35px;
+}
+.email_sec p {
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Inter";
+}
+.subcription_box {
+  margin-top: 35px;
+}
+.email_sec Form {
+}
+.email_sec label {
+}
+.subcription_box input {
+  padding: 12px 20px;
+  background: #f0f1ec;
+  border: none;
+}
+.subcription_box button {
+  background-color: #06c167;
+  padding: 12px 20px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.Copyright {
+  text-align: center;
+  margin: 20px 0 50px 0;
+}
+.checked_one {
+}
+.checked_one ul {
+  list-style: none;
+}
+.checked_one ul li {
+  font-family: "Inter";
+}
+
+.Copyright p {
+}
+.Copyright a {
+  color: #1d1d1f;
+  margin-left: 2px;
+  text-decoration: none;
+  font-family: "Inter";
+}
+.
+/*-------------mobile responsive--------------*/
+@media screen and (max-width: 600px) {
+  .All {
+  }
+  .bacg_gr {
+    height: 874px;
+  }
+  .hadder_section {
+  }
+  .hadder {
+  }
+  .Logo {
+  }
+  .Logo h1 {
+  }
+  .Menu {
+  }
+  .Menu nav {
+  }
+  .Menu nav ul {
+  }
+  .Menu nav ul li {
+  }
+  .Menu nav ul li a {
+  }
+  .Hero_section {
+  }
+  .Hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .Hero_One {
+    width: 100%;
+  }
+  .Hero_One h1 {
+    margin: 10px 10px 10px 10px;
+    font-size: 51px;
+  }
+  .Hero_One p {
+    margin: 10px 10px 10px 10px;
+  }
+  .Hero_One button {
+    margin: 10px 10px 10px 10px;
+    font-size: 16px;
+    padding: 20px 80px;
+  }
+  .Our_Partnar {
+    margin: 10px 0px 10px 0px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .Our_Partnar img {
+    padding-bottom: 19px;
+    padding-top: 20px;
+  }
+  .Hero_Two {
+  }
+  .hero_tex {
+  }
+  .Tag_Ratting {
+    margin-top: 288px;
+    margin-left: 58px;
+    position: absolute;
+    z-index: 1;
+  }
+
+  .Tag_Ratting h5 {
+  }
+  .five_stear {
+  }
+  .five {
+  }
+  .Tag_R {
+    position: absolute;
+    margin-top: 354px;
+    margin-left: 58px;
+  }
+  .Tag_R img {
+  }
+  .Tag_R h6 {
+  }
+  .Hero_Image {
+    margin: 10px 10px 10px 10px;
+  }
+  .Hero_Image img {
+  }
+  .Polcadot {
+    position: absolute;
+    margin: 301px 0px 0px 197px;
+  }
+  .Place {
+    height: 450px;
+  }
+  .Features {
+    margin: 300px 10px 70px 10px;
+  }
+  .Features_inn {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+  .Feat_One {
+    flex-direction: column;
+  }
+  .Feato {
+  }
+  .Feat_tex {
+  }
+  .Feat_tex h5 {
+  }
+  .Feat_tex h6 {
+  }
+  .Our_Benefit {
+    flex-direction: column;
+  }
+  .Benefit_One {
+    margin: 0px 10px 10px 10px;
+    width: 100px;
+  }
+  .Benefit_inn {
+    background-color: #f3fcf7;
+    width: 443px;
+    margin: 0px 10px 10px 10px;
+  }
+  .Benefit_inn img {
+    padding: 0;
+    margin: 20px 20px 20px 20px;
+    width: 300px;
+  }
+  .Benefit_Two {
+    width: 100%;
+    text-align: center;
+    padding-top: 25px;
+  }
+  .checked_one {
+  }
+  .Benefit_Two h5 {
+  }
+  .Benefit_Two h2 {
+    font-size: 35px;
+    padding-bottom: 40px;
+  }
+  .checked {
+    text-align: left;
+    margin-left: 70px;
+  }
+  .checkedd {
+  }
+  .Our_Stars {
+    flex-direction: column;
+    margin-top: 61px;
+  }
+  .Stars_one {
+    margin: 10px 10px 10px 0px;
+    width: 100%;
+    text-align: center;
+  }
+  .Count {
+    flex-direction: column;
+    text-align: center;
+    width: auto;
+  }
+  .Stars_one h6 {
+  }
+  .Stars_one h2 {
+    font-size: 35px;
+  }
+  .Stars_one button {
+    padding: 40px 70px;
+    align-items: center;
+    margin: 50px 0 0 0;
+    font-size: 16px;
+  }
+  .Stars_Two {
+    width: 100%;
+    width: 100%;
+    margin-top: 50px;
+  }
+  .Count_one {
+    padding-bottom: 27px;
+  }
+  .Stars_inn {
+  }
+  .Stars_inn img {
+    padding: 20px 20px;
+    width: 360px;
+  }
+  .Stars_inn {
+  }
+  .Stars_inn img {
+  }
+  .Our_Features {
+  }
+  .Features_one {
+  }
+  .Features_one h5 {
+  }
+  .Features_one h2 {
+    font-size: 35px;
+  }
+  .Features_Two {
+    margin: 0 15px 10px 15px;
+    flex-direction: column;
+    align-items: center;
+  }
+  .Features_Two img {
+    margin: auto;
+  }
+  .Featur {
+    width: 330px;
+  }
+  .Featur h5 {
+  }
+  .Featur p {
+  }
+  .Featur button {
+  }
+  .Our_Product {
+  }
+  .Product_one_ {
+    margin: 50px 010px 25px 10px;
+    text-align: center;
+  }
+  .Product_one_ h6 {
+  }
+  .Product_one_ h2 {
+    font-size: 35px;
+  }
+  .Product_tw {
+    margin: 0px 10px 20px 10px;
+  }
+  .Product_out {
+    flex-direction: column;
+    align-items: center;
+  }
+  .Product_inn {
+    height: 434px;
+    width: 330px;
+  }
+  .Product_inn img {
+  }
+  .Star {
+  }
+
+  .Product_inn h4 {
+  }
+  .Product_inn h3 {
+  }
+  .Product_inn button {
+  }
+  .Veggie_Foods {
+    height: auto;
+    margin: 0px;
+  }
+  .Veggie {
+    padding: 133px 0 133px 0;
+  }
+  .Veggie h2 {
+    font-size: 35px;
+  }
+  .Veggie_Foods button {
+    padding: 40px 100px;
+    align-items: center;
+    margin: 50px 0 0 0;
+    font-size: 16px;
+  }
+  .Footer {
+    flex-direction: column;
+    text-align: center;
+    margin: 80px 00px 30px 0px;
+  }
+
+  .Footer_one {
+    width: auto;
+    margin-top: 30px;
+  }
+  .Footer_one h4 {
+  }
+  .Footer_one p {
+  }
+  .Footer_Soclel {
+  }
+  .fotter {
+  }
+  .Footer_two {
+    margin-top: 30px;
+    margin-left: 0;
+    width: auto;
+  }
+  .Footer_tex {
+  }
+  .Footer_tex h4 {
+  }
+  .fotter_icon {
+    margin: 10px;
+  }
+  .fotter_icon ul {
+  }
+  .fotter_icon ul li {
+  }
+  .fotter_icon ul li a {
+  }
+  .Footer_Three {
+    margin-top: 30px;
+    width: auto;
+    margin-left: 0px;
+  }
+  .Footer_Four {
+    margin: auto;
+    margin-top: 20px;
+  }
+  .email_sec {
+    margin: 10px;
+  }
+  .email_sec p {
+  }
+  .subcription_box {
+  }
+  .subcription_box input {
+    padding: 15px 60px;
+    text-align: center;
+    margin-bottom: 18px;
+  }
+  .subcription_box button {
+    padding: 15px 115px;
+    text-align: center;
+  }
+  .Copyright {
+  }
+  .Copyright p {
+  }
+  .Copyright a {
+  }
+}
